@@ -4,6 +4,16 @@
 # To create a release, dispatch the https://github.com/yt-dlp/yt-dlp/actions/workflows/release.yml workflow on master
 -->
 
+### 2025.10.03.220921
+
+#### Core changes
+- [Merge pull request #1 from mrlifestyl/issue-14395](https://github.com/yt-dlp/yt-dlp/commit/79f9c1680ffd5b579533def261398323e93e1a1f) by [pukkandan](https://github.com/pukkandan)
+- [do not raise warning for encrypted URLs](https://github.com/yt-dlp/yt-dlp/commit/38678c1d0f2fd421cb04a37a3ddc1af9aaf16cba) by [pukkandan](https://github.com/pukkandan)
+- [use updated decryption code instead](https://github.com/yt-dlp/yt-dlp/commit/e766c05feb65378c437d04a7fcf91e76dc105c94) by [pukkandan](https://github.com/pukkandan)
+
+#### Extractor changes
+- **xhamster**: [fix extractor](https://github.com/yt-dlp/yt-dlp/commit/b17fe1a2f5a822f77ad8ebe9cab6ccbcd38c89f2) by [pukkandan](https://github.com/pukkandan)
+
 ### 2025.09.23
 
 #### Important changes
